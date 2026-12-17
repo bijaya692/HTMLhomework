@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px;
+            background: #eeedff;
+        }
+
+        .container {
+            width: 80%;
+            padding: 10px;
+            border: 2px solid black;
+            margin: auto;
+        }
+
+        header {
+            border: 2px solid black;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 10px;
+
+        }
+
+        nav {
+            border: 2px solid black;
+            padding: 20px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .left {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        section,
+        article,
+        aside {
+            border: 2px solid black;
+            padding: 40px;
+            text-align: center;
+        }
+
+        aside {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        footer {
+            border: 2px solid black;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            &Lt;header&gt;
+        </header>
+        <nav>
+            &lt;nav&gt;
+        </nav>
+        <div class="content">
+            <div class="left">
+                <section>
+                    &lt;section&gt;
+                </section>
+                <article>
+                    &lt;article&gt;
+                </article>
+            </div>
+            <aside>
+                &lt;aside&gt;
+            </aside>
+        </div>
+        <footer>
+            &lt;footer&gt;
+        </footer>
+    </div>
+</body>
+
+</html>
